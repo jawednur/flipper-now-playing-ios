@@ -1,0 +1,438 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		27D15AAA0BE040EED3E87D1E /* np_protocol.c in Sources */ = {isa = PBXBuildFile; fileRef = 2B42BCBFDFEC913BA749F842 /* np_protocol.c */; };
+		2D31D69EA4B09939F7EC6FC4 /* PlaybackStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B77A3C6BCA3BC329AF259D2C /* PlaybackStore.swift */; };
+		38307EC7D125C66C57B30A19 /* FNP.swift in Sources */ = {isa = PBXBuildFile; fileRef = 504F72998A3F219408E5E352 /* FNP.swift */; };
+		50DB1FB70110BFD438E9FBF0 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5457C8D220B47CF5F9F039D3 /* ContentView.swift */; };
+		5A464DF58AF5D6EFB45FC8DE /* FNP.swift in Sources */ = {isa = PBXBuildFile; fileRef = 504F72998A3F219408E5E352 /* FNP.swift */; };
+		5C4395462790225A22C6577A /* Artwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9EAD2CE859C87F201FCBA2A /* Artwork.swift */; };
+		71590B597C9950C12CBDD784 /* Artwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9EAD2CE859C87F201FCBA2A /* Artwork.swift */; };
+		B17F87543AE92FD6A34DA346 /* BluetoothLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94E901DD09596640EE025DA8 /* BluetoothLink.swift */; };
+		B7C0584719ACB59D0655E896 /* SystemAudio.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5729879204E18A7E3290728 /* SystemAudio.swift */; };
+		BBB453C004CA0454A371B74D /* MusicSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D36110F016C4C2633DC2C6D /* MusicSource.swift */; };
+		C02263468EE175E49E308C4D /* ProtocolTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97689FBBD5F7B40AADCC1D84 /* ProtocolTests.swift */; };
+		DADA91B3E5CFEB64797F936B /* PlaybackStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B77A3C6BCA3BC329AF259D2C /* PlaybackStore.swift */; };
+		E7B4B4EFF4E8EF019F2D93D2 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F29460408D528F077664FE92 /* AppModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0FE22A6A92086AB2C3DFB309 /* FlipperNowPlaying.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = FlipperNowPlaying.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		21F86C22EE0895829A6DEA73 /* np_protocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = np_protocol.h; sourceTree = "<group>"; };
+		2B42BCBFDFEC913BA749F842 /* np_protocol.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = np_protocol.c; sourceTree = "<group>"; };
+		3D36110F016C4C2633DC2C6D /* MusicSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicSource.swift; sourceTree = "<group>"; };
+		504F72998A3F219408E5E352 /* FNP.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FNP.swift; sourceTree = "<group>"; };
+		5457C8D220B47CF5F9F039D3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		94E901DD09596640EE025DA8 /* BluetoothLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothLink.swift; sourceTree = "<group>"; };
+		97689FBBD5F7B40AADCC1D84 /* ProtocolTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProtocolTests.swift; sourceTree = "<group>"; };
+		9AB1379FD9B8E735570C9542 /* Bridging.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Bridging.h; sourceTree = "<group>"; };
+		B77A3C6BCA3BC329AF259D2C /* PlaybackStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackStore.swift; sourceTree = "<group>"; };
+		C9EAD2CE859C87F201FCBA2A /* Artwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Artwork.swift; sourceTree = "<group>"; };
+		DFAF0FFD86BDA0E22ED3136D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F29460408D528F077664FE92 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		F5729879204E18A7E3290728 /* SystemAudio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemAudio.swift; sourceTree = "<group>"; };
+		F7C79126DBB90A8F9FA6C00D /* FlipperNowPlayingTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = FlipperNowPlayingTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1E0097C07DAAB096A1D5CC0C /* FlipperC */ = {
+			isa = PBXGroup;
+			children = (
+				9AB1379FD9B8E735570C9542 /* Bridging.h */,
+				2B42BCBFDFEC913BA749F842 /* np_protocol.c */,
+				21F86C22EE0895829A6DEA73 /* np_protocol.h */,
+			);
+			path = FlipperC;
+			sourceTree = "<group>";
+		};
+		4A7731D0451E786CE6A1A56B /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				97689FBBD5F7B40AADCC1D84 /* ProtocolTests.swift */,
+				1E0097C07DAAB096A1D5CC0C /* FlipperC */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		777848428335A6078351D402 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				C9EAD2CE859C87F201FCBA2A /* Artwork.swift */,
+				504F72998A3F219408E5E352 /* FNP.swift */,
+				B77A3C6BCA3BC329AF259D2C /* PlaybackStore.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		A669A004CD134B4505824E91 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				DFAF0FFD86BDA0E22ED3136D /* Info.plist */,
+				F15AF3C592C2F9066C545825 /* App */,
+				777848428335A6078351D402 /* Core */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		AFEEF47B9636967442D2643E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0FE22A6A92086AB2C3DFB309 /* FlipperNowPlaying.app */,
+				F7C79126DBB90A8F9FA6C00D /* FlipperNowPlayingTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BDC1668B525BEEB58B1A679B = {
+			isa = PBXGroup;
+			children = (
+				A669A004CD134B4505824E91 /* Sources */,
+				4A7731D0451E786CE6A1A56B /* Tests */,
+				AFEEF47B9636967442D2643E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F15AF3C592C2F9066C545825 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F29460408D528F077664FE92 /* AppModel.swift */,
+				94E901DD09596640EE025DA8 /* BluetoothLink.swift */,
+				5457C8D220B47CF5F9F039D3 /* ContentView.swift */,
+				3D36110F016C4C2633DC2C6D /* MusicSource.swift */,
+				F5729879204E18A7E3290728 /* SystemAudio.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		97A9299E3DF7A07739A4809B /* FlipperNowPlaying */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5BE5A7CAAAF27A2EF73E9A80 /* Build configuration list for PBXNativeTarget "FlipperNowPlaying" */;
+			buildPhases = (
+				722D847E77C3589824CCAE11 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FlipperNowPlaying;
+			packageProductDependencies = (
+			);
+			productName = FlipperNowPlaying;
+			productReference = 0FE22A6A92086AB2C3DFB309 /* FlipperNowPlaying.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E65B7B4C8AF17DF7E0E18C62 /* FlipperNowPlayingTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4258E1460EB23A51641BEA81 /* Build configuration list for PBXNativeTarget "FlipperNowPlayingTests" */;
+			buildPhases = (
+				51936100781BA099B4B7D7D7 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FlipperNowPlayingTests;
+			packageProductDependencies = (
+			);
+			productName = FlipperNowPlayingTests;
+			productReference = F7C79126DBB90A8F9FA6C00D /* FlipperNowPlayingTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B761585993106D9A2D64798A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					97A9299E3DF7A07739A4809B = {
+						ProvisioningStyle = Automatic;
+					};
+					E65B7B4C8AF17DF7E0E18C62 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = CCA53EC02F1A79C8BBDDD468 /* Build configuration list for PBXProject "FlipperNowPlaying" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = BDC1668B525BEEB58B1A679B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AFEEF47B9636967442D2643E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				97A9299E3DF7A07739A4809B /* FlipperNowPlaying */,
+				E65B7B4C8AF17DF7E0E18C62 /* FlipperNowPlayingTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		51936100781BA099B4B7D7D7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5C4395462790225A22C6577A /* Artwork.swift in Sources */,
+				38307EC7D125C66C57B30A19 /* FNP.swift in Sources */,
+				DADA91B3E5CFEB64797F936B /* PlaybackStore.swift in Sources */,
+				C02263468EE175E49E308C4D /* ProtocolTests.swift in Sources */,
+				27D15AAA0BE040EED3E87D1E /* np_protocol.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		722D847E77C3589824CCAE11 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E7B4B4EFF4E8EF019F2D93D2 /* AppModel.swift in Sources */,
+				71590B597C9950C12CBDD784 /* Artwork.swift in Sources */,
+				B17F87543AE92FD6A34DA346 /* BluetoothLink.swift in Sources */,
+				50DB1FB70110BFD438E9FBF0 /* ContentView.swift in Sources */,
+				5A464DF58AF5D6EFB45FC8DE /* FNP.swift in Sources */,
+				BBB453C004CA0454A371B74D /* MusicSource.swift in Sources */,
+				2D31D69EA4B09939F7EC6FC4 /* PlaybackStore.swift in Sources */,
+				B7C0584719ACB59D0655E896 /* SystemAudio.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		465E8B957CCA661203611358 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jawednur.flippernowplaying.tests;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = Tests/FlipperC/Bridging.h;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		54D7A0B48E27AC8A82EAE39B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jawednur.flippernowplaying.tests;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = Tests/FlipperC/Bridging.h;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6F7BE85A7D75CC6E640D2689 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8097A9F47206F3BF49BEE6B0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A875DF4C5A65E56C489245B1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Sources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jawednur.flippernowplaying;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E1B06604BFD4521AAE3A776D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Sources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jawednur.flippernowplaying;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4258E1460EB23A51641BEA81 /* Build configuration list for PBXNativeTarget "FlipperNowPlayingTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				465E8B957CCA661203611358 /* Debug */,
+				54D7A0B48E27AC8A82EAE39B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5BE5A7CAAAF27A2EF73E9A80 /* Build configuration list for PBXNativeTarget "FlipperNowPlaying" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E1B06604BFD4521AAE3A776D /* Debug */,
+				A875DF4C5A65E56C489245B1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CCA53EC02F1A79C8BBDDD468 /* Build configuration list for PBXProject "FlipperNowPlaying" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6F7BE85A7D75CC6E640D2689 /* Debug */,
+				8097A9F47206F3BF49BEE6B0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B761585993106D9A2D64798A /* Project object */;
+}
